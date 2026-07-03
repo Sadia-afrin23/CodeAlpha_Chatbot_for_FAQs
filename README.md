@@ -1,4 +1,4 @@
-# FAQ Chatbot
+# 🤖 FAQ Chatbot
 
 A simple FAQ chatbot built with Flask, HTML, CSS, and JavaScript.
 
