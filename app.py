@@ -139,6 +139,12 @@ def get_general_ai_answer(user_input):
 def index():
     return send_from_directory(app.static_folder, 'index.html')
 
+@app.route('/faqs', methods=['GET'])
+def faq_questions_endpoint():
+    return jsonify({
+        'questions': [faq['question'] for faq in faqs]
+    })
+
 @app.route('/chat', methods=['POST'])
 def chat():
     data = request.get_json(silent=True) or {}

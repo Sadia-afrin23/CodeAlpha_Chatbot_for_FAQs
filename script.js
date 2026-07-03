@@ -30,8 +30,15 @@ function addMessage(text, type, extra = {}) {
   if (type === 'bot' && extra.matched_question) {
     const matched = document.createElement('div');
     matched.className = 'matched-q';
-    matched.textContent = `Matched: "${extra.matched_question}"`;
+    matched.textContent = 'Matched question:';
     content.appendChild(matched);
+
+    const matchedButton = document.createElement('button');
+    matchedButton.type = 'button';
+    matchedButton.className = 'matched-question-chip';
+    matchedButton.textContent = extra.matched_question;
+    matchedButton.addEventListener('click', () => queueQuestion(extra.matched_question));
+    content.appendChild(matchedButton);
 
     if (extra.confidence) {
       const barWrap = document.createElement('div');
@@ -66,6 +73,52 @@ function showTyping() {
 function removeTyping() {
   const t = document.getElementById('typingIndicator');
   if (t) t.remove();
+}
+
+function queueQuestion(question) {
+  userInput.value = question;
+  userInput.focus();
+  window.setTimeout(() => sendMessage(question), 120);
+}
+
+function renderSuggestionChips(questions) {
+  const chipsWrap = document.getElementById('suggestionChips');
+  if (!chipsWrap) return;
+
+  const topFive = (questions || []).slice(0, 5);
+  chipsWrap.innerHTML = '';
+
+  if (!topFive.length) {
+    chipsWrap.innerHTML = '<div class="suggestion-loading">No suggestions available.</div>';
+    return;
+  }
+
+  topFive.forEach((question) => {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'chip';
+    chip.textContent = question;
+    chip.addEventListener('click', () => queueQuestion(question));
+    chipsWrap.appendChild(chip);
+  });
+}
+
+async function loadSuggestions() {
+  try {
+    const res = await fetch(`${apiBase}/faqs`);
+    if (!res.ok) throw new Error(`Request failed with status ${res.status}`);
+
+    const data = await res.json();
+    renderSuggestionChips(data.questions);
+  } catch (err) {
+    renderSuggestionChips([
+      "What's your return policy?",
+      'How long does shipping take?',
+      'How do I track my order?',
+      'What payment methods do you accept?',
+      'How do I reset my password?'
+    ]);
+  }
 }
 
 async function sendMessage(text) {
@@ -103,7 +156,8 @@ async function sendMessage(text) {
   }
 }
 
-function askSuggestion(btn) { sendMessage(btn.textContent); }
+function askSuggestion(btn) { queueQuestion(btn.textContent); }
 
 sendBtn.addEventListener('click', () => sendMessage());
 userInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') sendMessage(); });
+loadSuggestions();
