@@ -1,0 +1,70 @@
+[
+  {
+    "question": "What is your return policy?",
+    "answer": "You can return any item within 30 days of purchase for a full refund. Items must be unused and in original packaging."
+  },
+  {
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 5-7 business days. Express shipping takes 1-2 business days. Free shipping is available on orders over $50."
+  },
+  {
+    "question": "How do I track my order?",
+    "answer": "Once your order ships, you'll receive a tracking email with a link to track your package in real-time."
+  },
+  {
+    "question": "Do you offer international shipping?",
+    "answer": "Yes! We ship to over 50 countries worldwide. International shipping typically takes 10-15 business days."
+  },
+  {
+    "question": "How do I cancel my order?",
+    "answer": "You can cancel your order within 24 hours of placing it. After that, the order may have already been processed for shipping."
+  },
+  {
+    "question": "How can I oder?",
+    "answer": "You can place an order in 4 steps: 1) Browse products and click Add to Cart, 2) Open your cart and click Checkout, 3) Enter shipping and payment details, 4) Click Place Order. You will receive an order confirmation by email immediately."
+  },
+  {
+    "question": "How can I order?",
+    "answer": "You can place an order in 4 steps: 1) Browse products and click Add to Cart, 2) Open your cart and click Checkout, 3) Enter shipping and payment details, 4) Click Place Order. You will receive an order confirmation by email immediately."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, MasterCard, American Express, PayPal, and Apple Pay. All transactions are secured with SSL encryption."
+  },
+  {
+    "question": "Is my payment information secure?",
+    "answer": "Yes, all payment data is encrypted using industry-standard SSL technology. We never store your credit card information."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login page and enter your email. You'll receive a password reset link within 5 minutes."
+  },
+  {
+    "question": "Can I change my shipping address after ordering?",
+    "answer": "You can change your shipping address within 12 hours of placing the order by contacting our support team."
+  },
+  {
+    "question": "Do you have a loyalty or rewards program?",
+    "answer": "Yes! Our rewards program lets you earn 1 point per dollar spent. Every 100 points equals $5 off your next purchase."
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "You can reach our support team via email at support@shop.com, live chat on our website, or call us at 1-800-123-4567 (Mon-Fri, 9am-6pm EST)."
+  },
+  {
+    "question": "Are your products eco-friendly?",
+    "answer": "We are committed to sustainability. Over 70% of our products are made from recycled or sustainably sourced materials."
+  },
+  {
+    "question": "Can I exchange an item instead of returning it?",
+    "answer": "Absolutely! You can exchange any item within 30 days. Simply initiate a return and place a new order for the item you want."
+  },
+  {
+    "question": "What if I receive a damaged item?",
+    "answer": "If your item arrives damaged, please take a photo and contact us within 48 hours. We'll send a replacement or issue a full refund immediately."
+  },
+  {
+    "question": "Do you offer gift wrapping?",
+    "answer": "Yes, gift wrapping is available for $3.99 per item. You can add a personalized message during checkout."
+  }
+]

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ Chatbot</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="chat-wrapper">
+
+  <div class="chat-header">
+    <div class="bot-avatar">🤖</div>
+    <div class="header-info">
+      <h1>FAQ Assistant</h1>
+      <p><span class="online-dot"></span>Online · Ask me anything about our store</p>
+    </div>
+  </div>
+
+  <div class="chat-box" id="chatBox">
+    <div class="message bot">
+      <div class="msg-avatar">🤖</div>
+      <div class="msg-content">
+        <div class="bubble">
+          👋 Hi! I'm your FAQ Assistant. I can help you with questions about orders, shipping, returns, payments, and more!<br><br>
+          What would you like to know?
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input type="text" id="userInput" placeholder="Type your question here…" autocomplete="off"/>
+    <button class="send-btn" id="sendBtn">Send</button>
+  </div>
+
+  <div class="suggestions">
+    <p>Try asking</p>
+    <div class="suggestion-chips">
+      <button class="chip" onclick="askSuggestion(this)">What's your return policy?</button>
+      <button class="chip" onclick="askSuggestion(this)">How long does shipping take?</button>
+      <button class="chip" onclick="askSuggestion(this)">How do I track my order?</button>
+      <button class="chip" onclick="askSuggestion(this)">What payment methods do you accept?</button>
+      <button class="chip" onclick="askSuggestion(this)">How do I reset my password?</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
